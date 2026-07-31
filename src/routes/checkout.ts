@@ -1,0 +1,11 @@
+import { Router } from "express";
+import { checkout } from "../controllers/checkout.controller";
+import { requireCartId } from "../middlewares/cartSession";
+
+const router = Router();
+
+router.use(requireCartId);
+
+router.post("/", checkout);
+
+export default router;

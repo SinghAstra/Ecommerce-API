@@ -8,6 +8,7 @@ app.use(express.json());
 
 app.use("/products", productRoutes);
 app.use("/cart", cartRoutes);
+app.use("/checkout", checkoutRoutes);
 
 app.use(globalErrorHandler);
 
