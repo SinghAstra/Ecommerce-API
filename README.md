@@ -8,23 +8,25 @@ Built with **Node.js, Express, and TypeScript**. Data is persisted in-memory per
 
 ### 1. Install Dependencies
 
-\`\`\`bash
+```bash
 npm install
-\`\`\`
+```
 
 ### 2. Run the Server (Development)
 
 Starts the server on `http://localhost:3000` with hot-reloading via `tsx`.
-\`\`\`bash
+
+```bash
 npm run dev
-\`\`\`
+```
 
 ### 3. Run the Test Suite
 
 Executes the Vitest unit tests covering the core business logic, cart math, and discount generation idempotency.
-\`\`\`bash
+
+```bash
 npm test
-\`\`\`
+```
 
 ## 🛠️ API Reference & Testing Flow
 
