@@ -1,28 +1,14 @@
-export interface Product {
-  id: string;
-  name: string;
-  price: number;
-}
+import { Product, CartItem, Order, DiscountCode } from "../models/types";
 
-export interface CartItem {
-  productId: string;
-  quantity: number;
-}
+export const products: Product[] = [
+  { id: "p1", name: "Mechanical Keyboard", price: 120.0 },
+  { id: "p2", name: "Wireless Mouse", price: 50.0 },
+  { id: "p3", name: "Desk Mat", price: 25.0 },
+  { id: "p4", name: "USB-C Cable", price: 15.0 },
+];
 
-export interface Order {
-  id: string;
-  cartId: string;
-  items: CartItem[];
-  subtotal: number;
-  discountCodeApplied: string | null;
-  discountAmount: number;
-  total: number;
-  createdAt: Date;
-}
+export const carts = new Map<string, CartItem[]>();
 
-export interface DiscountCode {
-  code: string;
-  discountPercentage: number;
-  isUsed: boolean;
-  createdAt: Date;
-}
+export const orders: Order[] = [];
+
+export const discountCodes: DiscountCode[] = [];

@@ -1,8 +1,9 @@
 import express from "express";
 import productRoutes from "./routes/products";
+import checkoutRoutes from "./routes/checkout";
 import cartRoutes from "./routes/cart";
 import adminRoutes from "./routes/admin";
-import { globalErrorHandler } from "./middlewares/errorHandler";
+import { globalErrorHandler } from "./middlewares/error-handler";
 
 const app = express();
 app.use(express.json());
