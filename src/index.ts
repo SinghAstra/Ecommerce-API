@@ -1,6 +1,7 @@
 import express from "express";
 import productRoutes from "./routes/products";
 import cartRoutes from "./routes/cart";
+import adminRoutes from "./routes/admin";
 import { globalErrorHandler } from "./middlewares/errorHandler";
 
 const app = express();
@@ -9,6 +10,7 @@ app.use(express.json());
 app.use("/products", productRoutes);
 app.use("/cart", cartRoutes);
 app.use("/checkout", checkoutRoutes);
+app.use("/admin", adminRoutes);
 
 app.use(globalErrorHandler);
 
