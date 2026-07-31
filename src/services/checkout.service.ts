@@ -1,7 +1,7 @@
 import { carts, orders } from "../store/db";
 import { Order, DiscountCode } from "../models/types";
-import { calculateSubtotal } from "../utils/totals";
 import { validateCoupon, calculateDiscountAmount } from "../utils/coupon";
+import { calculateSubtotal } from "../utils/total";
 
 export const processCheckout = (
   cartId: string,

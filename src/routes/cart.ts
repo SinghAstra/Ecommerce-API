@@ -1,6 +1,6 @@
 import { Router } from "express";
 import { getCartItems, addToCart } from "../controllers/cart.controller";
-import { requireCartId } from "../middlewares/cartSession";
+import { requireCartId } from "../middlewares/cart-session";
 
 const router = Router();
 
